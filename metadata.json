@@ -1,0 +1,6 @@
+{
+  "name": "Shiden Editor",
+  "description": "Editor moveset karakter .xfbin offline untuk Naruto X Boruto: Ultimate Ninja Storm Connections",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
